@@ -1,0 +1,1 @@
+### This is a simple project that aims to use some basic concepts in Java (it's not an application)
